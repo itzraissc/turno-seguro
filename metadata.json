@@ -1,0 +1,6 @@
+{
+  "name": "Turno Seguro",
+  "description": "Aplicativo de alarme inteligente para plantões 12x36 para vigilantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
